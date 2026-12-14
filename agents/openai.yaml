@@ -1,0 +1,4 @@
+interface:
+  display_name: "书籍视觉图解"
+  short_description: "把阅读材料做成可核对的分析图与书页插画"
+  default_prompt: "用 @book-visual-atlas 根据我提供的书籍内容，制作一张正式、可核对的图解或书页插画。"
