@@ -2,7 +2,15 @@
 
 Turn a reading question into a diagram or illustration whose claims can be checked against the source.
 
-[Read the skill](SKILL.md) · [How to use](#quick-start) · [Illustrative example](#illustrative-example)
+**[Try the interactive evidence workbench](https://ladyriley.github.io/riley-archive-of-becoming/experiences/book-visual-atlas/)** · [Read the skill](SKILL.md) · [How to use](#quick-start)
+
+## Interactive public preview
+
+Enter your own passage or load an original invented practice example. Add manual claim, reason, objection and interpretation cards, trace each card to its source line, and export the annotated evidence board as Markdown or JSON. Runs entirely in your browser; no account or API key is required.
+
+[Open the demo](https://ladyriley.github.io/riley-archive-of-becoming/experiences/book-visual-atlas/) · [Inspect the source](https://github.com/Ladyriley/riley-archive-of-becoming/blob/main/experiences/book-visual-atlas/index.html)
+
+This dedicated preview demonstrates evidence organization. It does not implement automatic book analysis, model reasoning or the complete Agent Skill. It is not a change to commercial product terms.
 
 ## What you can create
 
