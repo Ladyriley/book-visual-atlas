@@ -57,6 +57,10 @@ This simple diagram demonstrates how argument structure can remain separate from
 
 将书籍、章节、笔记或学习材料转化为有出处的论证图、概念图、流程图、时间轴和文学插画。先核实材料，再构图；可编辑图形与审美插画采用不同的验证方式。区分原文明确陈述、分析性归纳和视觉诠释。
 
+## Help improve the evidence workflow
+
+Try the public preview with a short passage you have permission to use. If a source anchor is unclear, an annotation is difficult to edit, or an export is unexpected, [open an issue](https://github.com/Ladyriley/book-visual-atlas/issues/new) with the steps, expected behavior and actual behavior. Use invented or non-sensitive text in reports. Feedback is welcome; starring the repository is optional if you find it useful.
+
 ## Source and usage boundaries
 
 The skill does not include copyrighted books or images. Bring your own source material and check reuse rights for publication. Do not invent quotations or page numbers. Existing repository and product terms are unchanged.
